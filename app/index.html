@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Lantern — Real Black Friday Deals, Checked Nov 28</title>
+<meta name="description" content="18 Black Friday and Cyber Monday deals, each checked at its store on Nov 28, 2026, with sale price, usual price, discount and an honest verdict.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141a2e'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23f5a623'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="brand">
+    <span class="lantern" aria-hidden="true">◐</span>
+    <div>
+      <h1>Deal Lantern</h1>
+      <p class="tagline">Black Friday deals worth your money — every price checked at the store.</p>
+    </div>
+  </div>
+  <p class="checked-line">All 18 deals checked <strong>Nov 28, 2026, 10:09 AM CST</strong> · Prices in USD · Sale dates from each store</p>
+</header>
+
+<main>
+  <section class="controls" aria-label="Find a deal">
+    <input id="search" type="search" placeholder="Search a product, store or category…" aria-label="Search deals" autocomplete="off">
+    <div class="selects">
+      <label>Store
+        <select id="store">
+          <option>All</option>
+          <option>Amazon</option>
+          <option>Best Buy</option>
+          <option>Target</option>
+          <option>Walmart</option>
+        </select>
+      </label>
+      <label>Discount
+        <select id="discount">
+          <option value="all">Any discount</option>
+          <option value="25">25% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount">Biggest discount</option>
+          <option value="saved">Most dollars saved</option>
+          <option value="low">Lowest price</option>
+          <option value="high">Highest price</option>
+        </select>
+      </label>
+    </div>
+    <div id="chips" class="chips" role="group" aria-label="Category"></div>
+    <p id="count" class="count" aria-live="polite"></p>
+  </section>
+
+  <section id="grid" class="grid" aria-label="Deals"></section>
+
+  <section class="how">
+    <h2>How we check a deal</h2>
+    <p>Every price on this page was read on the morning of Nov 28, 2026, from the store's own product or search page, or from a deals roundup that names the store. The "usual" price is the list or comparable price the store itself shows next to the sale price. The verdict is worked out from those two numbers alone: <span class="verdict verdict-real">Real deal</span> means 50% off or $300+ saved, <span class="verdict verdict-solid">Solid deal</span> means 25–49% off, <span class="verdict verdict-modest">Modest saving</span> means 10–24% off, and <span class="verdict verdict-small">Small saving</span> means under 10% — still listed, but flagged honestly. Prices move fast over Black Friday weekend; the store's page is the final word. Full sources: see SOURCES.md in the project repository.</p>
+    <p class="fine">Deal Lantern is an independent roundup, not affiliated with Amazon, Best Buy, Target or Walmart. Store names are used only to say where a deal is sold. Links open the store in a new tab.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Deal Lantern · Black Friday 2026 · Built as a static site — no tracking, no sign-up, no prices fetched from anywhere.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
